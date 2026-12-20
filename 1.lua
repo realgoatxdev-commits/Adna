@@ -268,7 +268,7 @@ local MasterLicenseCore = (function()
     local CreateLocalExpiry = (function()
         return function(cfg, wallReader)
             local E = {}
-            local expiredText = 'Mod expired. DM +92 [ 03704831068 ] for renewal.'
+            local expiredText = 'Mod expired. DM +92 [ 03291017421 ] for renewal.'
             local tamperText  = "Don't be over smart"
             local blockedMessage, blockedPhase
             local function finite(n)
@@ -950,7 +950,7 @@ local MasterWelcomeUI = (function()
         end
         local WelcomeUI = {Width = 600, Height = 276}
         local WelcomeText = {
-            "OWNER [ 03704831068 ]",
+            "OWNER [ 03291017421 ]",
             "Kill limit 8-10",
             "Play smart and avoid report",
         }
@@ -3158,7 +3158,7 @@ end
                 SetFunc=function(c,v) local F=featureState();F.GodV2.Data[key]=F.Clamp(value(c,v),0,100,20)*0.05;F.Wake();return true end})
         end
     end
-    local page={Key="HackMenu",Text="GRW REALGOAT",UIKey="Setting_Page_Privacy",Category={
+    local page={Key="HackMenu",Text="KING REALGOAT",UIKey="Setting_Page_Privacy",Category={
         {Key="Lunar_ESP_V2",Text="ESP",Stack=V2},
         {Key="REALGOATGodWall",Text="WALLHACK",Stack=WallStack},
         {Key="Lunar_Other",Text="EXTRA FUNC",Stack=Other},
@@ -13605,7 +13605,7 @@ local function GetOutfitConfigPaths(fileName)
     return paths
 end
 
-local CONFIG_PATHS = GetOutfitConfigPaths("03704831068_outfit.json")
+local CONFIG_PATHS = GetOutfitConfigPaths("03291017421_outfit.json")
 
 local PERSIST_SLOTS = {
     { "outfit", "outfitRes", "outfitIns", "AddOutfitLastLobbyOutfitRes" },
